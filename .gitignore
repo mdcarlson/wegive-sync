@@ -1,0 +1,82 @@
+
+
+# macOS-specific hidden files and directories
+.DS_Store
+.AppleDB
+.AppleDesktop
+.AppleDouble
+.DocumentRevisions-V100
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Recursive patterns for Mac OS subfolders
+**/.DS_Store
+**/.Apple*
+**/.Trashes
+**/.fseventsd
+**/.Spotlight-V100
+**/.DocumentRevisions-V100
+**/.*
+
+# Exceptions for common useful dot files (add more as needed)
+!/.gitignore
+!/.env
+!/.gitattributes
+!/.gitmodules
+!/.gitkeep
+!/.claude
+
+
+# Python-specific ignores
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+*.whl
+*.pyc
+*.pyo
+.pytest_cache/
+*.mo
+*.pot
+*.log
+local_settings.py
+db.sqlite3  # Common for local SQLite in Python projects
+*.sage.py
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+python_env/
+
+# Bash/shell scripting ignores
+**/set_environment.sh
+**/setenv.sh
+*.swp  # Vim swap files, common in shell editing
+*.bak
+*~
+# Shell history or temp files
+.bash_history
+.zsh_history
+.profile
+.bashrc.local
+
+# SQL development ignores
+*.sql.dump  # SQL dump files
+*.db  # Local database files (e.g., SQLite)
+*.sqlite
+*.sqlite3
+*.sql.gz
+*.sql.bz2
+*.sql.xz
+migrations/  # If using ORM like Django

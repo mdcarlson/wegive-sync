@@ -1,0 +1,1 @@
+"""WeGive Sync Models Package - Pydantic models for data validation and processing."""
